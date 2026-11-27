@@ -217,7 +217,7 @@ export default function App() {
         <section id="work">
           <Head n="01" title="Work" />
           <div className="role mono" data-reveal>
-            <span>Software Developer, Veya Technologies, Faridabad</span>
+            <span>Software Engineer (SDE-1), Veya Technologies, Faridabad</span>
             <span>Jul 2024 to now</span>
           </div>
           <ol className="rows">
