@@ -88,9 +88,9 @@ export const projects: Project[] = [
 export const stack = [
   { group: 'Languages', items: ['TypeScript', 'JavaScript', 'Go', 'Python', 'SQL'] },
   { group: 'Frontend', items: ['React', 'Next.js', 'Redux Toolkit', 'Electron', 'Canvas API', 'HTML5', 'CSS3', 'Tailwind CSS'] },
-  { group: 'Backend', items: ['Node.js', 'Express.js', 'REST APIs', 'PostgreSQL', 'MongoDB', 'MySQL', 'Redis', 'NATS', 'Socket.IO', 'BullMQ'] },
-  { group: 'Tooling', items: ['End-to-end testing', 'Git', 'Bitbucket', 'Jenkins', 'Docker', 'CI/CD', 'Postman', 'Webpack', 'Chrome DevTools', 'FFmpeg'] },
-  { group: 'Protocols', items: ['REST', 'WebSocket', 'GraphQL', 'HTTP', 'ONVIF', 'HLS'] },
+  { group: 'Backend', items: ['Node.js', 'Express.js', 'REST APIs', 'PostgreSQL', 'MongoDB', 'MySQL', 'Redis', 'NATS', 'Socket.IO', 'BullMQ', 'gRPC', 'AWS S3', 'Yjs'] },
+  { group: 'Tooling', items: ['End-to-end testing', 'Git', 'Bitbucket', 'Jenkins', 'Docker', 'CI/CD', 'Postman', 'Webpack', 'Chrome DevTools', 'FFmpeg', 'OpenCV', 'RK3588 VPU (RKMPP, RGA)', 'ARM64 cross-compilation'] },
+  { group: 'Protocols', items: ['REST', 'WebSocket', 'GraphQL', 'HTTP', 'ONVIF', 'HLS', 'RTSP', 'WebRTC', 'H.264/H.265'] },
 ]
 
 export const education = [
