@@ -1,9 +1,11 @@
 import { lazy, Suspense, useEffect, useRef, useState } from 'react'
 import { education, links, projects, stack, stats, work } from './data'
 import { goTo, reducedMotion, startScroll } from './scroll'
-import { LockframeVisual, RelayVisual, ScrawlVisual } from './Visuals'
+import { ClinicFlowVisual, KilnVisual, LockframeVisual, RelayVisual, ScrawlVisual } from './Visuals'
 
 const visuals: Record<string, () => JSX.Element> = {
+  Kiln: KilnVisual,
+  ClinicFlow: ClinicFlowVisual,
   Lockframe: LockframeVisual,
   Scrawl: ScrawlVisual,
   Relay: RelayVisual,

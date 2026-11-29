@@ -83,14 +83,29 @@ export const projects: Project[] = [
     stack: ['React', 'TypeScript', 'Node.js', 'PostgreSQL', 'Redis', 'Docker'],
     code: 'https://github.com/amitkhairwal/Relay',
   },
+  {
+    name: 'Kiln',
+    kind: 'Self-service compute API',
+    text: 'Sign up, pick a plan and launch an instance, and a real Docker container starts behind it with its own CPU and memory limits and a private network per user. Every state change is a validated transition in an append-only event log, and hourly billing is worked out from that log. A worker keeps containers matching what was asked for, so a killed container is back in about four seconds. The instance limit and Idempotency-Key handling hold under concurrent requests, and the tests fail if the locking is removed.',
+    stack: ['Python', 'FastAPI', 'PostgreSQL', 'Redis', 'Docker', 'React', 'WebSocket'],
+    code: 'https://github.com/amitkhairwal/Kiln',
+  },
+  {
+    name: 'ClinicFlow',
+    kind: 'Clinic intake on FHIR and HL7',
+    text: 'Front desk registers patients and books appointments, clinicians add intake notes, and an admin reads the audit log. Patients and appointments live on a FHIR R4 server. Phone numbers and notes stay in the app database, encrypted. It takes HL7 v2 ADT messages over HTTP into FHIR Patient and Encounter and replies with an ACK, and a repeated message is applied once. A SMART on FHIR launch (OAuth2 with PKCE) opens a chart from an EHR, tried against the public SMART sandbox. Patient names are kept out of logs, with a test that checks it. Demo data only, and not HIPAA compliant.',
+    stack: ['Python', 'FastAPI', 'SQLAlchemy', 'PostgreSQL', 'FHIR', 'HL7 v2', 'SMART on FHIR', 'React', 'TypeScript'],
+    live: 'https://clinicflow-web-w37h.onrender.com',
+    code: 'https://github.com/amitkhairwal/Clinicflow',
+  },
 ]
 
 export const stack = [
   { group: 'Languages', items: ['TypeScript', 'JavaScript', 'Go', 'Python', 'SQL'] },
   { group: 'Frontend', items: ['React', 'Next.js', 'Redux Toolkit', 'Electron', 'Canvas API', 'HTML5', 'CSS3', 'Tailwind CSS'] },
-  { group: 'Backend', items: ['Node.js', 'Express.js', 'REST APIs', 'PostgreSQL', 'MongoDB', 'MySQL', 'Redis', 'NATS', 'Socket.IO', 'BullMQ', 'gRPC', 'AWS S3', 'Yjs'] },
+  { group: 'Backend', items: ['Node.js', 'Express.js', 'FastAPI', 'SQLAlchemy', 'REST APIs', 'PostgreSQL', 'MongoDB', 'MySQL', 'Redis', 'NATS', 'Socket.IO', 'BullMQ', 'gRPC', 'AWS S3', 'Yjs'] },
   { group: 'Tooling', items: ['End-to-end testing', 'Git', 'Bitbucket', 'Jenkins', 'Docker', 'CI/CD', 'Postman', 'Webpack', 'Chrome DevTools', 'FFmpeg', 'OpenCV', 'RK3588 VPU (RKMPP, RGA)', 'ARM64 cross-compilation'] },
-  { group: 'Protocols', items: ['REST', 'WebSocket', 'GraphQL', 'HTTP', 'ONVIF', 'HLS', 'RTSP', 'WebRTC', 'H.264/H.265'] },
+  { group: 'Protocols', items: ['REST', 'FHIR R4', 'HL7 v2', 'SMART on FHIR', 'OAuth2', 'WebSocket', 'GraphQL', 'HTTP', 'ONVIF', 'HLS', 'RTSP', 'WebRTC', 'H.264/H.265'] },
 ]
 
 export const education = [

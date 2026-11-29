@@ -106,3 +106,21 @@ export function ScrawlVisual() {
     </figure>
   )
 }
+
+export function KilnVisual() {
+  return (
+    <figure className="vis shot">
+      <img src="/shots/kiln.png" alt="Kiln dashboard listing running instances with plan, status and CPU" loading="lazy" />
+      <figcaption className="mono">dashboard, run locally with Docker Compose</figcaption>
+    </figure>
+  )
+}
+
+export function ClinicFlowVisual() {
+  return (
+    <figure className="vis shot">
+      <img src="/shots/clinicflow.png" alt="ClinicFlow patient page with a booked appointment" loading="lazy" />
+      <figcaption className="mono">front desk view, demo patient only</figcaption>
+    </figure>
+  )
+}
